@@ -1,0 +1,14 @@
+// cl-cupertino-segmented-stage-1519: Test Suite
+import "../csg_1519.zk"
+
+fn test_run():
+    let seg = create_cupertino_segment_1519(1)
+    if seg.segment_count != 5: sys_exit(1)
+    if seg.active_index != 1: sys_exit(1)
+    let offset = cupertino_segment_offset_1519(2, 80)
+    let exp_off = 160 + (4)
+    if offset != exp_off: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-cupertino-segmented-stage-1519!")

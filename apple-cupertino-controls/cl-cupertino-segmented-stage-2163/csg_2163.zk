@@ -1,0 +1,14 @@
+// cl-cupertino-segmented-stage-2163
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+model CupertinoSegmentSpec:
+    segment_count: int
+    active_index: int
+    pill_radius: int
+
+fn create_cupertino_segment_2163(active_idx: int) -> CupertinoSegmentSpec:
+    return CupertinoSegmentSpec(5, active_idx, 8)
+
+fn cupertino_segment_offset_2163(active_idx: int, seg_width: int) -> int:
+    return (active_idx * seg_width) + 3
